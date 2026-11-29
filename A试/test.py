@@ -1,10 +1,3 @@
-﻿import subprocess
+﻿from Combination_Module.net_wifi_auto_switch import net_wifi_auto_switch
 
-
-# 强制关闭（卡住时用）
-def close_天翼云盘_force():
-    ret = subprocess.run(["taskkill", "/f", "/im", "ecloud.exe"], capture_output=True, encoding="gbk", errors="replace")
-    return ret
-
-
-close_天翼云盘_force()
+net_ok = net_wifi_auto_switch(wifi_args=["1"])
